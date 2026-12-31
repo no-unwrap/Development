@@ -1,0 +1,67 @@
+# Local private and nested repositories
+/local/
+
+# C, C++, CMake, sanitizers, and coverage
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exe
+*.out
+*.dSYM/
+compile_commands.json
+.cache/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+Testing/
+
+# Rust and Cargo
+target/
+**/*.rs.bk
+
+# Python, uv, pytest, mypy, and Ruff
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# GPU, Lean, and Nix
+*.ptx
+*.cubin
+.lake/
+result
+result-*
+
+# Generated test fixtures and large media
+*.ppm
+*.pgm
+*.pbm
+*.png
+*.jpg
+*.bin
+*.npy
+*.npz
+
+# Editors and operating systems
+*~
+\#*#
+.#*
+*.swp
+.DS_Store
